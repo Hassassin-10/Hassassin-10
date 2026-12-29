@@ -1,7 +1,7 @@
 # ![Wanted — Hassassin D. Dev, 3,000,000,000 Berries. Luffy grins at a laptop on deck.](assets/wanted.webp)
 
 <p align="center">
-  <strong>Ahoy! I’m Hassassin, a developer from Karnataka, India.</strong><br>
+  <strong>Ahoy! I’m HEMANTH, a developer from Karnataka, India.</strong><br>
   I build desktop and Android apps that work offline. The Grand Line has terrible Wi-Fi.
 </p>
 
